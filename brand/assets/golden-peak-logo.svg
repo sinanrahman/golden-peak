@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1080 1080">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: none;
+        stroke: #fff;
+        stroke-miterlimit: 10;
+        stroke-width: .4px;
+      }
+    </style>
+  </defs>
+  <g id="Layer_2" data-name="Layer 2">
+    <image width="4000" height="2500" transform="translate(-99.82 191.11) scale(.31)" xlink:href="bf9a7bc5-3c4f-499c-b3f8-400569b352cc copy.png"/>
+  </g>
+  <g id="Lines-2" data-name="Lines">
+    <line class="cls-1" x1="-700.81" y1="-17.49" x2="31.38" y2="926.92"/>
+    <line class="cls-1" x1="-1166.47" y1="46.34" x2="6.92" y2="863.1"/>
+    <line class="cls-1" x1="-664.26" y1="-.58" x2="111.47" y2="908.41"/>
+  </g>
+</svg>
