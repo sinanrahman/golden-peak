@@ -186,9 +186,180 @@ const GOLDEN_PEAK_CONFIG = {
     }
   }
 
+  function initNavigation() {
+    var header = document.getElementById("gp-header");
+    if (header) {
+      var onScroll = function () {
+        if (window.scrollY > 12) {
+          header.classList.add("is-scrolled");
+        } else {
+          header.classList.remove("is-scrolled");
+        }
+      };
+      window.addEventListener("scroll", onScroll, { passive: true });
+      onScroll();
+    }
+
+    var menuItems = document.querySelectorAll("[data-gp-menu-item]");
+    function closeAllMenus(except) {
+      for (var i = 0; i < menuItems.length; i++) {
+        if (menuItems[i] !== except) {
+          menuItems[i].classList.remove("is-open");
+          var trig = menuItems[i].querySelector(".gp-nav-trigger");
+          if (trig) trig.setAttribute("aria-expanded", "false");
+        }
+      }
+    }
+
+    for (var i = 0; i < menuItems.length; i++) {
+      (function (item) {
+        var trigger = item.querySelector(".gp-nav-trigger");
+        if (!trigger) return;
+        trigger.addEventListener("click", function (e) {
+          e.preventDefault();
+          var wasOpen = item.classList.contains("is-open");
+          closeAllMenus(wasOpen ? null : item);
+          if (!wasOpen) {
+            item.classList.add("is-open");
+            trigger.setAttribute("aria-expanded", "true");
+          }
+        });
+      })(menuItems[i]);
+    }
+
+    document.addEventListener("click", function (e) {
+      if (!e.target.closest("[data-gp-menu-item]")) {
+        closeAllMenus(null);
+      }
+    });
+
+    document.addEventListener("keydown", function (e) {
+      if (e.key === "Escape") {
+        closeAllMenus(null);
+        closeDrawer();
+      }
+    });
+
+    var drawer = document.getElementById("gp-mobile-drawer");
+    var openBtns = document.querySelectorAll("[data-gp-drawer-open]");
+    var closeBtns = document.querySelectorAll("[data-gp-drawer-close]");
+    var lastDrawerTrigger = null;
+
+    function openDrawer() {
+      if (!drawer) return;
+      lastDrawerTrigger = document.activeElement;
+      drawer.classList.add("is-open");
+      drawer.setAttribute("aria-hidden", "false");
+      document.body.classList.add("gp-nav-open");
+      var closeEl = drawer.querySelector("[data-gp-drawer-close]");
+      if (closeEl) closeEl.focus();
+    }
+
+    function closeDrawer() {
+      if (!drawer || !drawer.classList.contains("is-open")) return;
+      drawer.classList.remove("is-open");
+      drawer.setAttribute("aria-hidden", "true");
+      document.body.classList.remove("gp-nav-open");
+      if (lastDrawerTrigger && typeof lastDrawerTrigger.focus === "function") {
+        lastDrawerTrigger.focus();
+      }
+    }
+
+    for (var j = 0; j < openBtns.length; j++) {
+      openBtns[j].addEventListener("click", openDrawer);
+    }
+    for (var k = 0; k < closeBtns.length; k++) {
+      closeBtns[k].addEventListener("click", closeDrawer);
+    }
+    if (drawer) {
+      drawer.addEventListener("click", function (e) {
+        if (e.target === drawer) closeDrawer();
+      });
+    }
+
+    var mobileGroups = document.querySelectorAll("[data-gp-mobile-group]");
+    for (var g = 0; g < mobileGroups.length; g++) {
+      (function (grp) {
+        var btn = grp.querySelector(".gp-mobile-group-btn");
+        if (!btn) return;
+        btn.addEventListener("click", function () {
+          var expanded = grp.classList.toggle("is-open");
+          btn.setAttribute("aria-expanded", expanded ? "true" : "false");
+        });
+      })(mobileGroups[g]);
+    }
+  }
+
+  function initTabsAndAccordions() {
+    var tabGroups = document.querySelectorAll("[data-gp-tab-group]");
+    for (var i = 0; i < tabGroups.length; i++) {
+      (function (group) {
+        var buttons = group.querySelectorAll("[data-gp-tab-target]");
+        var targetSelector = group.getAttribute("data-gp-tab-scope");
+        var scope = targetSelector ? document.querySelector(targetSelector) : document;
+        if (!scope) scope = document;
+
+        for (var j = 0; j < buttons.length; j++) {
+          (function (btn) {
+            btn.addEventListener("click", function () {
+              var val = btn.getAttribute("data-gp-tab-target");
+              for (var b = 0; b < buttons.length; b++) {
+                buttons[b].classList.remove("is-active");
+                buttons[b].setAttribute("aria-selected", "false");
+              }
+              btn.classList.add("is-active");
+              btn.setAttribute("aria-selected", "true");
+
+              var items = scope.querySelectorAll("[data-gp-tab-item]");
+              for (var k = 0; k < items.length; k++) {
+                var cat = items[k].getAttribute("data-gp-tab-item");
+                if (val === "all" || cat === val) {
+                  items[k].removeAttribute("hidden");
+                } else {
+                  items[k].setAttribute("hidden", "");
+                }
+              }
+            });
+          })(buttons[j]);
+        }
+      })(tabGroups[i]);
+    }
+
+    var accTriggers = document.querySelectorAll("[data-gp-accordion-trigger]");
+    for (var a = 0; a < accTriggers.length; a++) {
+      (function (btn) {
+        btn.addEventListener("click", function () {
+          var item = btn.closest(".gp-accordion-item");
+          if (!item) return;
+          var isOpen = item.classList.toggle("is-open");
+          btn.setAttribute("aria-expanded", isOpen ? "true" : "false");
+        });
+      })(accTriggers[a]);
+    }
+  }
+
+  function initMotion() {
+    if (window.AOS && typeof window.AOS.init === "function") {
+      window.AOS.init({
+        duration: 450,
+        once: true,
+        offset: 30,
+        disable: function () {
+          return (
+            window.matchMedia &&
+            window.matchMedia("(prefers-reduced-motion: reduce)").matches
+          );
+        },
+      });
+    }
+  }
+
   document.addEventListener("DOMContentLoaded", function () {
     initCopyrightYear();
+    initNavigation();
+    initTabsAndAccordions();
     initPortalTriggers();
     initDevForms();
+    initMotion();
   });
 })();

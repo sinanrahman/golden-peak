@@ -7,561 +7,316 @@
     <title>Platforms | Golden Peak Markets</title>
 
     <link rel="shortcut icon" type="image/png" href="images/favicon.png" />
-
     <meta
       name="description"
-      content="Discover Golden Peak Markets trading platform direction designed around clarity, market awareness and informed decisions. MetaTrader 5 integration is pending confirmation."
+      content="Trading platform architecture planned for Golden Peak Markets across desktop, web and mobile workflows, with official MetaTrader 5 integration pending confirmation."
     />
     <meta property="og:title" content="Platforms | Golden Peak Markets" />
     <meta
       property="og:description"
-      content="Discover Golden Peak Markets trading platform direction designed around clarity, market awareness and informed decisions."
+      content="Trading platform architecture planned for Golden Peak Markets across desktop, web and mobile workflows, with official integration pending confirmation."
     />
     <meta property="og:type" content="website" />
     <meta property="og:image" content="images/og-image.jpg" />
 
     <link rel="stylesheet" href="css/bootstrap.min.css" />
-    <link rel="stylesheet" href="css/ggcc.css" />
-    <link rel="stylesheet" href="css/style.css" />
-    <link rel="stylesheet" href="css/widget.css" />
-    <link rel="stylesheet" href="css/enqury.css" />
-    <link rel="stylesheet" type="text/css" href="css/animate.css" />
-    <script src="js/modernizr.custom.js"></script>
-    <link rel="stylesheet" type="text/css" href="css/owl.carousel.min.css" />
-    <link
-      rel="stylesheet"
-      type="text/css"
-      href="css/owl.theme.default.min.css"
-    />
     <link href="css/aos.css" rel="stylesheet" />
-    <link rel="stylesheet" type="text/css" href="css/effect1.css" />
+    <link rel="stylesheet" href="css/gp-theme.css" />
   </head>
-  <body>
-    <section class="header-page hr-top" id="normal-header">
-      <header class="header_area">
-        <div class="main_header_area animated">
-          <nav id="navigation1" class="navigation">
-            <div class="nav-header">
-              <a class="nav-brand" href="index.html"
-                ><img src="images/gp-logo-dark.png" alt="Golden Peak Markets"
-              /></a>
-              <div class="nav-toggle"></div>
-            </div>
+  <body class="gp-site">
+    <a class="gp-skip-link" href="#main-content">Skip to main content</a>
 
-            <div class="nav-search">
-              <div class="nav-menus-wrapper">
-                <ul class="nav-menu align-to-right">
-                  <li><a class="" href="index.html">Home</a></li>
-
-                  <li>
-                    <a href="#" class="stable">Trading</a>
-                    <div class="megamenu-panel">
-                      <div class="megamenu-lists">
-                        <ul class="megamenu-list">
-                          <li><a href="markets.html">Markets</a></li>
-                          <li><a href="platforms.html">Platforms</a></li>
-                          <li>
-                            <a href="account-types.html">Account Types</a>
-                          </li>
-                        </ul>
-                      </div>
-                    </div>
-                  </li>
-
-                  <li><a class="" href="promotions.html">Promotions</a></li>
-                  <li><a class="" href="learn-more.html">Learn More</a></li>
-                  <li><a class="" href="news.html">News</a></li>
-
-                  <li>
-                    <a href="#" class="">About</a>
-                    <div class="megamenu-panel">
-                      <div class="megamenu-lists">
-                        <ul class="megamenu-list">
-                          <li><a href="about.html">About Us</a></li>
-                          <li><a href="contact.html">Contact Us</a></li>
-                        </ul>
-                      </div>
-                    </div>
-                  </li>
-
-                  <li>
-                    <a class="" href="bullion-investor.html"
-                      >Bullion Investor</a
-                    >
-                  </li>
-
-                  <div class="menu-enq">
-                    <a href="#" data-gp-portal="register">Open Account</a>
+    <header class="gp-header" id="gp-header">
+      <div class="gp-wrap gp-header-inner">
+        <a class="gp-brand-link" href="index.html" aria-label="Golden Peak Markets Home">
+          <img src="images/gp-logo-dark.png" alt="Golden Peak Markets" />
+        </a>
+        <nav class="gp-nav" aria-label="Primary Navigation">
+          <ul class="gp-nav-list">
+            <li class="gp-nav-item"><a class="gp-nav-link" href="index.html">Home</a></li>
+            <li class="gp-nav-item" data-gp-menu-item>
+              <button type="button" class="gp-nav-trigger" aria-expanded="false" aria-haspopup="true">Trading <span class="gp-chevron" aria-hidden="true"></span></button>
+              <div class="gp-megamenu gp-megamenu--wide">
+                <div class="gp-megamenu-cols">
+                  <div>
+                    <div class="gp-megamenu-heading">Markets &amp; Accounts</div>
+                    <ul class="gp-megamenu-links">
+                      <li><a href="markets.html">Markets <small>Currencies, metals, indices &amp; CFDs</small></a></li>
+                      <li><a href="account-types.html">Account Types <small>Compare planned account structures</small></a></li>
+                      <li><a href="bullion-investor.html">Bullion Investor <small>Precious metals concepts</small></a></li>
+                    </ul>
                   </div>
-
-                  <div class="menu-enq2">
-                    <a href="#" data-gp-portal="login">Login</a>
+                  <div>
+                    <div class="gp-megamenu-heading">Platforms</div>
+                    <ul class="gp-megamenu-links">
+                      <li><a class="is-active" href="platforms.html">Trading Platforms <small>Desktop, Web Terminal &amp; Mobile</small></a></li>
+                      <li><a href="tools.html">Trading Tools <small>Indicators, calendar &amp; calculators</small></a></li>
+                    </ul>
                   </div>
+                </div>
+              </div>
+            </li>
+            <li class="gp-nav-item" data-gp-menu-item>
+              <button type="button" class="gp-nav-trigger" aria-expanded="false" aria-haspopup="true">Education &amp; Insights <span class="gp-chevron" aria-hidden="true"></span></button>
+              <div class="gp-megamenu">
+                <div class="gp-megamenu-heading">Knowledge &amp; Updates</div>
+                <ul class="gp-megamenu-links">
+                  <li><a href="learn-more.html">Learn More <small>Analysis, quantitative rules &amp; psychology</small></a></li>
+                  <li><a href="news.html">News &amp; Blogs <small>Editorial market commentary</small></a></li>
+                  <li><a href="promotions.html">Promotions <small>Future client programme overview</small></a></li>
                 </ul>
               </div>
-            </div>
-          </nav>
-        </div>
-      </header>
-    </section>
-
-    <section class="header-page hr-top" id="fixed-nr-header">
-      <header class="header_area">
-        <div class="main_header_area animated">
-          <nav id="navigation2" class="navigation">
-            <div class="nav-header">
-              <a class="nav-brand" href="index.html"
-                ><img src="images/gp-logo-dark.png" alt="Golden Peak Markets"
-              /></a>
-              <div class="nav-toggle"></div>
-            </div>
-
-            <div class="nav-search">
-              <div class="nav-menus-wrapper">
-                <ul class="nav-menu align-to-right">
-                  <li><a class="" href="index.html">Home</a></li>
-
-                  <li>
-                    <a href="#" class="stable">Trading</a>
-                    <div class="megamenu-panel">
-                      <div class="megamenu-lists">
-                        <ul class="megamenu-list">
-                          <li><a href="markets.html">Markets</a></li>
-                          <li><a href="platforms.html">Platforms</a></li>
-                          <li>
-                            <a href="account-types.html">Account Types</a>
-                          </li>
-                        </ul>
-                      </div>
-                    </div>
-                  </li>
-
-                  <li><a class="" href="promotions.html">Promotions</a></li>
-                  <li><a class="" href="learn-more.html">Learn More</a></li>
-                  <li><a class="" href="news.html">News</a></li>
-
-                  <li>
-                    <a href="#" class="">About</a>
-                    <div class="megamenu-panel">
-                      <div class="megamenu-lists">
-                        <ul class="megamenu-list">
-                          <li><a href="about.html">About Us</a></li>
-                          <li><a href="contact.html">Contact Us</a></li>
-                        </ul>
-                      </div>
-                    </div>
-                  </li>
-
-                  <li>
-                    <a class="" href="bullion-investor.html"
-                      >Bullion Investor</a
-                    >
-                  </li>
-
-                  <div class="menu-enq">
-                    <a href="#" data-gp-portal="register">Open Account</a>
-                  </div>
-
-                  <div class="menu-enq2">
-                    <a href="#" data-gp-portal="login">Login</a>
-                  </div>
+            </li>
+            <li class="gp-nav-item" data-gp-menu-item>
+              <button type="button" class="gp-nav-trigger" aria-expanded="false" aria-haspopup="true">Company <span class="gp-chevron" aria-hidden="true"></span></button>
+              <div class="gp-megamenu">
+                <div class="gp-megamenu-heading">Golden Peak Markets</div>
+                <ul class="gp-megamenu-links">
+                  <li><a href="about.html">About Us <small>Brand vision, mission &amp; values</small></a></li>
+                  <li><a href="careers.html">Careers <small>Join our developing team</small></a></li>
+                  <li><a href="contact.html">Contact Us <small>Support desk &amp; enquiry form</small></a></li>
                 </ul>
               </div>
-            </div>
-          </nav>
-        </div>
-      </header>
-    </section>
+            </li>
+          </ul>
+          <div class="gp-header-actions">
+            <a href="#" class="gp-btn gp-btn--primary gp-btn--sm" data-gp-portal="register">Open Account</a>
+            <a href="#" class="gp-btn gp-btn--secondary-dark gp-btn--sm" data-gp-portal="login">Login</a>
+          </div>
+        </nav>
+        <a href="#" class="gp-btn gp-btn--primary gp-btn--sm gp-mobile-open-cta" data-gp-portal="register">Open Account</a>
+        <button type="button" class="gp-mobile-toggle" aria-label="Open navigation menu" aria-controls="gp-mobile-drawer" aria-expanded="false" data-gp-drawer-open>
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><line x1="3" y1="6" x2="21" y2="6" /><line x1="3" y1="12" x2="21" y2="12" /><line x1="3" y1="18" x2="21" y2="18" /></svg>
+        </button>
+      </div>
+    </header>
 
-    <div class="markets-full">
-      <div class="container">
-        <div class="row align-items-center">
-          <div class="col-lg-7 col-md-6">
-            <div class="market-hed">
-              <nav class="gp-breadcrumb" aria-label="Breadcrumb">
-                <a href="index.html">Home</a>
-                <span aria-hidden="true">/</span>
-                <span>Trading</span>
-                <span aria-hidden="true">/</span>
-                <span>Platforms</span>
-              </nav>
-              <h3 class="m-padng">Golden Peak Markets</h3>
-              <h2>Platforms</h2>
-            </div>
-          </div>
-          <div class="col-lg-5 col-md-6">
-            <div class="markets-img">
-              <img class="markts-img-img" src="images/metatrader-5.png" alt="Trading platform illustration" />
-              <img class="p-mobile" src="images/metatrader-5-mobile.png" alt="" />
-              <img class="p-serch" src="images/metatrader-5-serch.png" alt="" />
-            </div>
-          </div>
-        </div>
+    <div class="gp-mobile-drawer" id="gp-mobile-drawer" aria-hidden="true" role="dialog" aria-modal="true" aria-label="Mobile Navigation">
+      <div class="gp-mobile-panel">
+        <div class="gp-mobile-panel-head"><img src="images/gp-logo-dark.png" alt="Golden Peak Markets" /><button type="button" class="gp-mobile-close" aria-label="Close navigation menu" data-gp-drawer-close>&times;</button></div>
+        <nav class="gp-mobile-nav" aria-label="Mobile Menu">
+          <a class="gp-mobile-single-link" href="index.html">Home</a>
+          <div class="gp-mobile-group is-open" data-gp-mobile-group><button type="button" class="gp-mobile-group-btn" aria-expanded="true">Trading <span class="gp-chevron" aria-hidden="true"></span></button><div class="gp-mobile-group-links"><a href="markets.html">Markets</a><a href="platforms.html">Platforms</a><a href="account-types.html">Account Types</a><a href="bullion-investor.html">Bullion Investor</a><a href="tools.html">Trading Tools</a></div></div>
+          <div class="gp-mobile-group" data-gp-mobile-group><button type="button" class="gp-mobile-group-btn" aria-expanded="false">Education &amp; Insights <span class="gp-chevron" aria-hidden="true"></span></button><div class="gp-mobile-group-links"><a href="learn-more.html">Learn More</a><a href="news.html">News &amp; Blogs</a><a href="promotions.html">Promotions</a></div></div>
+          <div class="gp-mobile-group" data-gp-mobile-group><button type="button" class="gp-mobile-group-btn" aria-expanded="false">Company <span class="gp-chevron" aria-hidden="true"></span></button><div class="gp-mobile-group-links"><a href="about.html">About Us</a><a href="careers.html">Careers</a><a href="contact.html">Contact Us</a></div></div>
+        </nav>
+        <div class="gp-mobile-panel-ctas"><a href="#" class="gp-btn gp-btn--primary" data-gp-portal="register">Open Account</a><a href="#" class="gp-btn gp-btn--secondary-dark" data-gp-portal="login">Login</a></div>
       </div>
     </div>
 
-    <div class="trading-market-full">
-      <img class="trading-market-bac-sh" src="images/product-shadow.png" alt="" />
-      <div class="container">
-        <div class="row">
-          <div class="col-lg-12">
-            <div class="b5-mt5">
-              <div class="b5-mt5-img">
-                <img src="images/b5-mt5.png" data-aos="fade-up" alt="MetaTrader 5 Mobile Preview" />
-              </div>
+    <div class="gp-subnav" aria-label="Platform Sections">
+      <div class="gp-wrap">
+        <ul class="gp-subnav-list">
+          <li><a class="is-active" href="#mt5-overview">MetaTrader 5</a></li>
+          <li><a href="#web-terminal">Web Terminal</a></li>
+          <li><a href="#mobile-terminal">Mobile Terminal</a></li>
+          <li><a href="#workspace-guide">Workspace Guide</a></li>
+        </ul>
+      </div>
+    </div>
 
-              <div class="b5-mt5-full">
-                <div class="b5-mt5-txt">
-                  <h2 data-aos="fade-left">Your Market. Your Strategy.</h2>
-                  <p data-aos="fade-left">
-                    Discover a trading experience designed around clarity,
-                    market awareness and informed decisions. Golden Peak Markets
-                    MetaTrader 5 (MT5) platform integration and licensing
-                    availability are currently pending confirmation.
-                  </p>
-
-                  <h3 class="plat-b5point" data-aos="fade-right">
-                    <span></span>Drawing tools and technical indicators for
-                    chart analysis.
-                  </h3>
-                  <h3 class="plat-b5point" data-aos="fade-right">
-                    <span></span>Support for structured trading strategies and
-                    Expert Advisors (subject to platform rules).
-                  </h3>
-                  <h3 class="plat-b5point" data-aos="fade-right">
-                    <span></span>Multi-device accessibility across desktop, web
-                    and mobile workflows.
-                  </h3>
-                  <h3 class="plat-b5point" data-aos="fade-right">
-                    <span></span>MT5 licensing and server integration pending
-                    official confirmation.
-                  </h3>
-                </div>
-                <div class="row">
-                  <div class="col-lg-4 col-md-4">
-                    <div class="b5-mt5-butn" data-aos="flip-right">
-                      <a href="#" data-gp-portal="platform">
-                        <img src="images/windows.png" alt="Windows" />
-                        <h2>
-                          Windows <br /><span>Pending Integration</span>
-                        </h2>
-                      </a>
-                    </div>
-                  </div>
-                  <div class="col-lg-4 col-md-4">
-                    <div
-                      class="b5-mt5-butn b5-mt5-butn-apple"
-                      data-aos="flip-up"
-                    >
-                      <a href="#" data-gp-portal="platform">
-                        <img src="images/apple.png" alt="Apple" />
-                        <h2>Apple <br /><span>Pending Integration</span></h2>
-                      </a>
-                    </div>
-                  </div>
-                  <div class="col-lg-4 col-md-4">
-                    <div class="b5-mt5-butn" data-aos="flip-left">
-                      <a href="#" data-gp-portal="platform">
-                        <img src="images/android.png" alt="Android" />
-                        <h2>
-                          Android <br /><span>Pending Integration</span>
-                        </h2>
-                      </a>
-                    </div>
-                  </div>
-                </div>
-              </div>
+    <main id="main-content">
+      <section class="gp-page-hero gp-page-hero--light" id="mt5-overview">
+        <div class="gp-wrap gp-page-hero-grid">
+          <div>
+            <nav class="gp-breadcrumb" aria-label="Breadcrumb">
+              <a href="index.html">Home</a><span aria-hidden="true">/</span><span>Trading</span><span aria-hidden="true">/</span><span>Platforms</span>
+            </nav>
+            <span class="gp-eyebrow">Golden Peak Markets</span>
+            <h1>Your Market. <span class="gp-accent">Your Strategy.</span></h1>
+            <p>
+              Discover a trading experience designed around clarity, market
+              awareness and informed decisions. Golden Peak Markets MetaTrader 5
+              (MT5) platform integration and licensing availability are
+              currently pending confirmation.
+            </p>
+            <div class="gp-btn-group">
+              <a href="#" class="gp-btn gp-btn--primary" data-gp-portal="platform">Platform Status</a>
+              <a href="#mobile-terminal" class="gp-btn gp-btn--secondary-light">Explore Mobile Terminal</a>
             </div>
           </div>
 
-          <div class="col-lg-12">
-            <div class="web-terminal">
-              <h2 data-aos="fade-right">Web Terminal</h2>
-              <p data-aos="fade-left">
-                Browser-based terminal access enables chart inspection and order
-                workflows without local desktop installation, subject to final
-                Golden Peak Markets platform integration confirmation.
-              </p>
-              <img src="images/meta5.webp" data-aos="fade-up" alt="MetaTrader 5 Web Terminal preview" />
+          <div class="gp-page-hero-media">
+            <!-- ASSET TO REPLACE: MetaTrader 5 desktop workspace mockup -->
+            <div class="gp-asset-slot" data-asset-slot="mt5-desktop" style="background: var(--gp-charcoal); max-width: 520px; width: 100%;">
+              <img src="images/meta5.webp" alt="MetaTrader 5 workspace overview placeholder" style="max-height: 330px; object-fit: contain; padding: 16px;" />
+              <div class="gp-asset-caption">Illustrative platform preview — MT5 desktop integration pending confirmation</div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- METATRADER FEATURES GRID -->
+      <section class="gp-section gp-section--white">
+        <div class="gp-wrap">
+          <div class="gp-section-head gp-section-head--center">
+            <div>
+              <span class="gp-eyebrow">Platform Capabilities</span>
+              <h2>MetaTrader 5 <span class="gp-accent">Features</span></h2>
+              <p>Key analytical and workflow capabilities supported across planned desktop, web and mobile access.</p>
             </div>
           </div>
 
-          <div class="col-lg-12">
-            <div class="b5-mt5">
-              <div class="b5-mt5-img">
-                <img src="images/mobile-terminal.webp" data-aos="fade-up" alt="Mobile trading terminal preview" />
+          <div class="gp-grid gp-grid--2">
+            <div class="gp-card gp-card--ivory">
+              <span class="gp-step-num">01</span>
+              <h3>Chart Analysis &amp; Indicators</h3>
+              <p>Drawing tools and technical indicators for structured multi-timeframe chart analysis.</p>
+            </div>
+            <div class="gp-card gp-card--ivory">
+              <span class="gp-step-num">02</span>
+              <h3>Structured Trading Strategies</h3>
+              <p>Support for structured trading strategies and Expert Advisors (subject to platform rules).</p>
+            </div>
+            <div class="gp-card gp-card--ivory">
+              <span class="gp-step-num">03</span>
+              <h3>Multi-Device Accessibility</h3>
+              <p>Multi-device accessibility across desktop, browser web and mobile workflows.</p>
+            </div>
+            <div class="gp-card gp-card--ivory">
+              <span class="gp-step-num">04</span>
+              <h3>Integration Readiness</h3>
+              <p>MT5 licensing and live server integration pending official confirmation.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- DARK DOWNLOAD SECTION -->
+      <section class="gp-section gp-section--dark">
+        <div class="gp-wrap">
+          <div class="gp-section-head">
+            <div>
+              <span class="gp-eyebrow">Download Channels (Pending)</span>
+              <h2>Platform Access <span class="gp-accent">Across Devices</span></h2>
+            </div>
+            <div class="gp-section-head-copy">
+              <p>Direct installers and application store links remain disabled until Golden Peak Markets platform integration is formally completed.</p>
+            </div>
+          </div>
+
+          <div class="gp-platform-downloads" style="margin-top: 0;">
+            <a class="gp-download-card" href="#" data-gp-portal="platform">
+              <img loading="lazy" decoding="async" src="images/windows.png" alt="Windows" />
+              <div><strong>Windows</strong><span>Pending Integration</span></div>
+            </a>
+            <a class="gp-download-card" href="#" data-gp-portal="platform">
+              <img loading="lazy" decoding="async" src="images/apple.png" alt="Apple" />
+              <div><strong>Apple</strong><span>Pending Integration</span></div>
+            </a>
+            <a class="gp-download-card" href="#" data-gp-portal="platform">
+              <img loading="lazy" decoding="async" src="images/android.png" alt="Android" />
+              <div><strong>Android</strong><span>Pending Integration</span></div>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <!-- WEB TERMINAL SPLIT (Ivory Surface) -->
+      <section class="gp-section gp-section--light" id="web-terminal">
+        <div class="gp-wrap gp-split gp-split--45-55">
+          <div>
+            <span class="gp-eyebrow">Browser Trading</span>
+            <h2 style="font-size: var(--gp-text-h2); margin-bottom: 14px;">Web <span class="gp-accent">Terminal</span></h2>
+            <p class="gp-measure" style="color: var(--gp-text-secondary); margin-bottom: 24px;">
+              Browser-based terminal access enables chart inspection and order
+              workflows without local desktop installation, subject to final
+              Golden Peak Markets platform integration confirmation.
+            </p>
+            <a href="#" class="gp-btn gp-btn--primary" data-gp-portal="platform">Launch Status</a>
+          </div>
+
+          <!-- ASSET TO REPLACE: Web trading browser interface -->
+          <div class="gp-asset-slot" data-asset-slot="web-trading-desktop" style="background: var(--gp-white); padding: 20px;">
+            <img loading="lazy" decoding="async" src="images/meta5.webp" alt="MetaTrader 5 Web Terminal preview" style="object-fit: contain; max-height: 360px;" />
+          </div>
+        </div>
+      </section>
+
+      <!-- MOBILE TERMINAL SPLIT (Black Surface with supplied trading-platform.png) -->
+      <section class="gp-section gp-section--black" id="mobile-terminal">
+        <div class="gp-wrap gp-platform-stage">
+          <div class="gp-platform-device">
+            <!-- ASSET TO REPLACE: Mobile app store terminal mockup -->
+            <div data-asset-slot="mt5-mobile">
+              <img loading="lazy" decoding="async" src="brand/assets/images/trading-platform.png" alt="Mobile trading terminal preview" />
+            </div>
+          </div>
+
+          <div>
+            <span class="gp-eyebrow">On-The-Go Market Access</span>
+            <h2 style="font-size: var(--gp-text-h2); margin-bottom: 14px;">Mobile <span class="gp-accent">Terminal</span></h2>
+            <p style="color: var(--gp-text-muted-dark); margin-bottom: 24px;">
+              Mobile charting and position monitoring for iOS and Android
+              devices, supporting informed market awareness wherever your
+              session takes you (integration pending confirmation):
+            </p>
+            <div class="gp-grid" style="gap: 12px;">
+              <div class="gp-card gp-card--dark" style="padding: 16px 20px;">
+                <p style="color: var(--gp-text-on-dark);">Interactive price charts, drawing tools and technical indicators</p>
               </div>
-
-              <div class="b5-mt5-full">
-                <div class="b5-mt5-txt b5-mt5-txt-mbterm">
-                  <h2 data-aos="fade-left">Mobile Terminal</h2>
-                  <p data-aos="fade-left">
-                    Mobile charting and position monitoring for iOS and Android
-                    devices, supporting informed market awareness wherever your
-                    session takes you (integration pending confirmation):
-                  </p>
-
-                  <h3 class="plat-b5point" data-aos="fade-right">
-                    <span></span>Interactive price charts, drawing tools and
-                    technical indicators
-                  </h3>
-                  <h3 class="plat-b5point" data-aos="fade-right">
-                    <span></span>Structured order management and risk parameter
-                    controls
-                  </h3>
-                  <h3 class="plat-b5point" data-aos="fade-right">
-                    <span></span>Real-time market quote visibility once live
-                    servers are connected
-                  </h3>
-                </div>
+              <div class="gp-card gp-card--dark" style="padding: 16px 20px;">
+                <p style="color: var(--gp-text-on-dark);">Structured order management and risk parameter controls</p>
+              </div>
+              <div class="gp-card gp-card--dark" style="padding: 16px 20px;">
+                <p style="color: var(--gp-text-on-dark);">Real-time market quote visibility once live servers are connected</p>
               </div>
             </div>
           </div>
         </div>
-      </div>
-      <img
-        class="mobile-platfrm-bac-sh2"
-        src="images/product-shadow-right.png"
-        alt=""
-      />
-    </div>
+      </section>
 
-    <div class="platfrm-table-full">
-      <div class="container">
-        <div class="row">
-          <div class="col-lg-12">
-            <div class="platfrm-table-hed">
-              <h2>Choosing Your Trading Workspace</h2>
-              <p>
-                Different workflows suit different traders: desktop terminals
-                support deep multi-chart analysis, browser terminals offer quick
-                access without installation, and mobile apps help monitor open
-                positions on the move. Official Golden Peak Markets platform
-                availability will be announced prior to launch.
-              </p>
-            </div>
+      <!-- WORKSPACE GUIDE (White Surface) -->
+      <section class="gp-section gp-section--white" id="workspace-guide">
+        <div class="gp-wrap gp-split gp-split--45-55">
+          <div>
+            <span class="gp-eyebrow">Workflow Guidance</span>
+            <h2 style="font-size: var(--gp-text-h2);">Choosing Your <span class="gp-accent">Trading Workspace</span></h2>
+          </div>
+          <div>
+            <p class="gp-measure" style="color: var(--gp-text-secondary); margin-bottom: 20px;">
+              Different workflows suit different traders: desktop terminals
+              support deep multi-chart analysis, browser terminals offer quick
+              access without installation, and mobile apps help monitor open
+              positions on the move. Official Golden Peak Markets platform
+              availability will be announced prior to launch.
+            </p>
+            <a href="tools.html" class="gp-text-link">Explore Trading Tools <span aria-hidden="true">&rarr;</span></a>
           </div>
         </div>
-      </div>
-    </div>
+      </section>
+    </main>
 
-    <div class="footer">
-      <div class="container">
-        <div class="row">
-          <div class="col-lg-4">
-            <div class="ft-getin">
-              <h3>Get in Touch</h3>
-              <div class="ft-getin-bx">
-                <img src="images/map.png" alt="" />
-                <p>
-                  Sample Business Centre<br />Dubai, United Arab Emirates
-                  <br /><small>(Sample Development Placeholder)</small>
-                </p>
-              </div>
-              <div class="ft-getin-bx">
-                <img src="images/ft-support.png" alt="" />
-                <p>
-                  <a href="#" data-gp-portal="login">+971 XX XXX XXXX (Sample)</a>
-                </p>
-              </div>
-              <div class="ft-getin-bx">
-                <img src="images/paper-plane.png" alt="" />
-                <p>
-                  <a href="mailto:support@goldenpeak.example"
-                    >support@goldenpeak.example</a
-                  >
-                </p>
-              </div>
-              <div class="ft-logo">
-                <a href="index.html"
-                  ><img src="images/gp-logo-dark.png" alt="Golden Peak Markets"
-                /></a>
-              </div>
-              <p class="ft-brand-summary">
-                Golden Peak Markets is a forex trading brand built around
-                ambition, clarity and progress, with a focus on knowledge,
-                discipline and informed decision-making.
-              </p>
-            </div>
-          </div>
-
-          <div class="col-lg-8">
-            <div class="ft-main-full">
-              <div class="row">
-                <div class="col-lg-3 col-sm-6">
-                  <div class="ft-compny">
-                    <h3>Company</h3>
-                    <a href="about.html">About Us</a>
-                    <a href="about.html#mision-vision">Mission &amp; Vision</a>
-                    <a href="careers.html">Careers</a>
-                  </div>
-                </div>
-
-                <div class="col-lg-6 col-sm-6">
-                  <div class="ft-resorce">
-                    <h3>Resources</h3>
-                    <div class="ft-resorce1">
-                      <a href="tools.html">Trading Tools</a>
-                      <a href="account-types.html">Account Types</a>
-                      <a href="platforms.html">Platforms</a>
-                    </div>
-                    <div class="ft-resorce1">
-                      <a href="learn-more.html">Learn More</a>
-                      <a href="#" data-gp-portal="ib">IB Login</a>
-                    </div>
-                  </div>
-                </div>
-
-                <div class="col-lg-3 col-sm-6">
-                  <div class="ft-compny">
-                    <h3>Licensing</h3>
-                    <a href="ploicy-statement.html">Policy Statement</a>
-                    <a href="cookie-policy.html">Cookie Policy</a>
-                    <a href="risk-disclosure.html">Risk Disclosure</a>
-                    <a href="terms-and-conditions.html">Terms and Conditions</a>
-                  </div>
-                </div>
-
-                <div class="col-lg-5 col-sm-6">
-                  <div class="ft-quick">
-                    <h3>Quick Links</h3>
-                    <div class="ft-resorce1">
-                      <a href="markets.html">Trading</a>
-                      <a href="promotions.html">Promotions</a>
-                      <a href="learn-more.html">Learn More</a>
-                    </div>
-                    <div class="ft-resorce1">
-                      <a href="news.html">News &amp; Blogs</a>
-                      <a href="bullion-investor.html">Bullion Investor</a>
-                    </div>
-                  </div>
-                </div>
-
-                <div class="col-lg-4 col-sm-6">
-                  <div class="ft-social">
-                    <h3>Social Media</h3>
-                    <div class="ft-social-bx">
-                      <img src="images/facebook.png" alt="" />
-                      <p>
-                        <a
-                          href="#"
-                          data-gp-portal="social"
-                          data-gp-social="facebook"
-                          >Facebook</a
-                        >
-                      </p>
-                    </div>
-                    <div class="ft-social-bx">
-                      <img src="images/instagram.png" alt="" />
-                      <p>
-                        <a
-                          href="#"
-                          data-gp-portal="social"
-                          data-gp-social="instagram"
-                          >Instagram</a
-                        >
-                      </p>
-                    </div>
-                    <div class="ft-social-bx">
-                      <img src="images/youtube.png" alt="" />
-                      <p>
-                        <a
-                          href="#"
-                          data-gp-portal="social"
-                          data-gp-social="youtube"
-                          >YouTube</a
-                        >
-                      </p>
-                    </div>
-                  </div>
-                </div>
-
-                <div class="col-lg-3 col-sm-6">
-                  <div class="ft-social">
-                    <h3>Contact Us</h3>
-                    <div class="ft-social-bx">
-                      <img src="images/ft-support.png" alt="" />
-                      <p><a href="contact.html">Support Desk</a></p>
-                    </div>
-                    <div class="ft-social-bx">
-                      <img src="images/paper-plane.png" alt="" />
-                      <p>
-                        <a href="mailto:support@goldenpeak.example"
-                          >Mail Support</a
-                        >
-                      </p>
-                    </div>
-                    <div class="ft-social-bx">
-                      <img src="images/whatsapp.png" alt="" />
-                      <p><a href="#" data-gp-portal="whatsapp">Messaging</a></p>
-                    </div>
-                  </div>
-                </div>
-              </div>
-            </div>
-          </div>
-
-          <div class="col-lg-12">
-            <div class="disclimer">
-              <h2>Risk Disclosure :</h2>
-              <p>
-                Trading financial instruments involves significant risk and may
-                result in the loss of invested capital. Trading may not be
-                suitable for all individuals. Before making trading decisions,
-                consider your financial objectives, level of experience and risk
-                tolerance. (Provisional risk-disclosure copy subject to
-                jurisdiction-specific legal review before publication.)
-              </p>
-
-              <h2>Legal &amp; Registration :</h2>
-              <p>
-                Company legal name: Pending confirmation. &bull; Company
-                registration number: Pending confirmation. &bull; Regulatory
-                authority: Pending confirmation. &bull; Registered office:
-                Pending confirmation. &bull; Licence number: Pending
-                confirmation.
-              </p>
-            </div>
-
-            <div class="ft-copy">
-              <p>
-                &copy; <span data-gp-year>2026</span> Golden Peak Markets. All
-                Rights Reserved.
-              </p>
-            </div>
+    <footer class="gp-footer">
+      <div class="gp-wrap">
+        <div class="gp-footer-top">
+          <a class="gp-footer-brand" href="index.html" aria-label="Golden Peak Markets Home"><img loading="lazy" decoding="async" src="images/gp-logo-dark.png" alt="Golden Peak Markets" /></a>
+          <div class="gp-footer-utility">
+            <div class="gp-footer-social-group"><span class="gp-footer-social-label">Social Media</span><div class="gp-footer-icon-row"><a class="gp-footer-icon-btn" href="#" data-gp-portal="social" data-gp-social="facebook" aria-label="Facebook"><img loading="lazy" decoding="async" src="images/facebook.png" alt="" /></a><a class="gp-footer-icon-btn" href="#" data-gp-portal="social" data-gp-social="instagram" aria-label="Instagram"><img loading="lazy" decoding="async" src="images/instagram.png" alt="" /></a><a class="gp-footer-icon-btn" href="#" data-gp-portal="social" data-gp-social="youtube" aria-label="YouTube"><img loading="lazy" decoding="async" src="images/youtube.png" alt="" /></a></div></div>
+            <div class="gp-footer-social-group"><span class="gp-footer-social-label">Contact Us</span><div class="gp-footer-icon-row"><a class="gp-footer-icon-btn" href="contact.html" aria-label="Support Desk"><img loading="lazy" decoding="async" src="images/ft-support.png" alt="" /></a><a class="gp-footer-icon-btn" href="mailto:support@goldenpeak.example" aria-label="Mail Support"><img loading="lazy" decoding="async" src="images/paper-plane.png" alt="" /></a><a class="gp-footer-icon-btn" href="#" data-gp-portal="whatsapp" aria-label="Messaging"><img loading="lazy" decoding="async" src="images/whatsapp.png" alt="" /></a></div></div>
           </div>
         </div>
+        <div class="gp-footer-cols">
+          <div><div class="gp-footer-col-title">Get in Touch</div><p class="gp-footer-contact-item">Sample Business Centre<br />Dubai, United Arab Emirates<br /><small>(Sample Development Placeholder)</small></p><p class="gp-footer-contact-item"><a href="#" data-gp-portal="login">+971 XX XXX XXXX (Sample)</a></p><p class="gp-footer-contact-item"><a href="mailto:support@goldenpeak.example">support@goldenpeak.example</a></p><p class="gp-footer-contact-item" style="margin-top: 12px;">Golden Peak Markets is a forex trading brand built around ambition, clarity and progress, with a focus on knowledge, discipline and informed decision-making.</p></div>
+          <div><div class="gp-footer-col-title">Trading</div><ul class="gp-footer-links"><li><a href="markets.html">Markets</a></li><li><a href="account-types.html">Account Types</a></li><li><a href="platforms.html">Platforms</a></li><li><a href="bullion-investor.html">Bullion Investor</a></li><li><a href="#" data-gp-portal="ib">IB Login</a></li></ul></div>
+          <div><div class="gp-footer-col-title">Resources</div><ul class="gp-footer-links"><li><a href="tools.html">Trading Tools</a></li><li><a href="learn-more.html">Learn More</a></li><li><a href="news.html">News &amp; Blogs</a></li><li><a href="promotions.html">Promotions</a></li></ul></div>
+          <div><div class="gp-footer-col-title">Company</div><ul class="gp-footer-links"><li><a href="about.html">About Us</a></li><li><a href="about.html#mision-vision">Mission &amp; Vision</a></li><li><a href="careers.html">Careers</a></li><li><a href="contact.html">Contact Us</a></li></ul></div>
+          <div><div class="gp-footer-col-title">Licensing</div><ul class="gp-footer-links"><li><a href="ploicy-statement.html">Policy Statement</a></li><li><a href="cookie-policy.html">Cookie Policy</a></li><li><a href="risk-disclosure.html">Risk Disclosure</a></li><li><a href="terms-and-conditions.html">Terms and Conditions</a></li></ul></div>
+        </div>
+        <div class="gp-footer-legal">
+          <div><strong>Risk Disclosure :</strong> Trading financial instruments involves significant risk and may result in the loss of invested capital. Trading may not be suitable for all individuals. Before making trading decisions, consider your financial objectives, level of experience and risk tolerance. (Provisional risk-disclosure copy subject to jurisdiction-specific legal review before publication.)</div>
+          <div><strong>Legal &amp; Registration :</strong> Company legal name: Pending confirmation. &bull; Company registration number: Pending confirmation. &bull; Regulatory authority: Pending confirmation. &bull; Registered office: Pending confirmation. &bull; Licence number: Pending confirmation.</div>
+        </div>
+        <div class="gp-footer-bottom">
+          <span>&copy; <span data-gp-year>2026</span> Golden Peak Markets. All Rights Reserved.</span>
+          <span>Development Environment — Placeholders subject to confirmation</span>
+        </div>
       </div>
-    </div>
+    </footer>
 
     <script src="js/bootstrap.bundle.min.js"></script>
     <script src="js/jquery-3.3.1.min.js"></script>
-    <script src="js/owl.carousel.js"></script>
-    <script type="text/javascript" src="js/aos.js"></script>
-    <script src="js/classie.js"></script>
-    <script src="js/pathLoader.js"></script>
-    <script src="js/main.js"></script>
-    <script src="js/script.js"></script>
+    <script src="js/aos.js"></script>
     <script src="js/gp-config.js"></script>
-    <script type="text/javascript">
-      $(function () {
-        AOS.init({
-          duration: 1200,
-          once: true,
-        });
-      });
-    </script>
-    <script>
-      $("#fixed-nr-header").hide();
-      $(window).scroll(function () {
-        if ($(this).scrollTop() > 1) {
-          $("#fixed-nr-header").slideDown(500);
-          $("#normal-header").slideUp(500);
-        } else {
-          $("#fixed-nr-header").slideUp(500);
-          $("#normal-header").slideDown(500);
-        }
-      });
-    </script>
   </body>
 </html>
