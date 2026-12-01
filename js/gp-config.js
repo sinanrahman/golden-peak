@@ -541,7 +541,7 @@ const GOLDEN_PEAK_CONFIG = {
     }
 
     var blocks = document.querySelectorAll(
-      "[data-gp-reveal], [data-aos], .gp-section-head, .gp-showcase-banner, .gp-platform-stage, .gp-cta-inner, .gp-table-wrap, .gp-form-card, .gp-legal-doc, .gp-funding-strip, .gp-conditions-row"
+      "[data-gp-reveal], [data-aos], .gp-section-head, .gp-showcase-banner, .gp-platform-stage, .gp-cta-inner, .gp-table-wrap, .gp-form-card, .gp-legal-doc, .gp-funding-strip, .gp-conditions-row, .gp-visual-frame, .gp-card-visual-inset"
     );
     for (var i = 0; i < blocks.length; i++) {
       addTarget(blocks[i], 0);
