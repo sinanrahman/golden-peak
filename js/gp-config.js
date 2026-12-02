@@ -466,23 +466,24 @@ const GOLDEN_PEAK_CONFIG = {
       mouseDrag: true,
       touchDrag: true,
       responsiveRefreshRate: 100,
-      smartSpeed: reduced ? 0 : 500,
-      animateIn: reduced ? false : "gpHeroIn",
-      animateOut: reduced ? false : "gpHeroOut",
+      smartSpeed: reduced ? 0 : 550,
+      animateIn: false,
+      animateOut: false,
       autoplay: !reduced,
       autoplayTimeout: 6500,
       autoplayHoverPause: true,
       items: 1,
     });
 
-    function labelDots() {
+    function cleanSliderChrome() {
+      $slider.find(".owl-nav").remove();
       var dots = document.querySelectorAll(".gp-hero-dots .owl-dot");
       for (var i = 0; i < dots.length; i++) {
         dots[i].setAttribute("aria-label", "Go to slide " + (i + 1));
       }
     }
-    labelDots();
-    $slider.on("refreshed.owl.carousel changed.owl.carousel", labelDots);
+    cleanSliderChrome();
+    $slider.on("refreshed.owl.carousel changed.owl.carousel", cleanSliderChrome);
 
     var heroRegion = $slider[0].closest(".gp-hero") || $slider[0];
     if (heroRegion && !reduced) {
